@@ -1,0 +1,4 @@
+interface:
+  display_name: "CS2 Market Bot"
+  short_description: "Plan and build CS2 skin market bots"
+  default_prompt: "Use $cs2-market-bot to design a 24/7 CS2 skin market skill with coverage, source tiers, alert rules, templates, and an MVP roadmap."
